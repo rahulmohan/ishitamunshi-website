@@ -8,7 +8,7 @@ const mediaFeatures = [
     publication: "The Detroit News",
     title: "AI chatbots can help teens learn social skills",
     date: "December 2026",
-    url: "https://www.detroitnews.com/story/opinion/2026/12/24/ai-chatbots-can-help-teens-learn-social-skills-opinion/93346398007",
+    url: "https://www.newsbreak.com/the-detroit-news-402772492/5089726591433-ai-shouldn-t-replace-human-connection-it-should-help-us-practice-it-opinion",
     type: "Opinion",
   },
   {
@@ -52,7 +52,7 @@ export default function MediaBanner() {
           className="text-center mb-6 sm:mb-8"
         >
           <span className="font-[family-name:var(--font-inter)] text-[10px] tracking-[0.3em] uppercase text-[--accent]">
-            Featured In
+            Media Appearances
           </span>
         </motion.div>
 
